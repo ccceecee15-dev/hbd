@@ -1,0 +1,114 @@
+Create a fully responsive mobile-first “Spotify Wrapped for Our Friendship” website inspired by Spotify Wrapped story slides. The website should feel emotional, nostalgic, cinematic, modern, and visually polished — like an actual Spotify Wrapped experience, but personalized for two close friends in a long-distance friendship.
+
+STYLE & VISUAL DIRECTION:
+
+Inspired by Spotify Wrapped aesthetics:
+bold gradients
+glowing neon overlays
+animated abstract blobs
+fullscreen story-card slides
+smooth transitions
+large typography
+dark mode
+Use vibrant animated gradients: green, purple, pink, orange, black.
+Add subtle grain/noise texture overlays.
+Make everything feel dynamic and premium.
+The entire site should feel like a real annual recap experience.
+
+TECH STACK:
+
+Use HTML, CSS, and JavaScript.
+No frameworks required.
+Use smooth scrolling or snap-slide transitions between sections.
+Make it optimized for mobile screens first.
+Add subtle animations everywhere:
+fade-ins
+parallax movement
+floating gradients
+rotating album art
+animated counters
+hover/tap effects
+
+WEBSITE STRUCTURE:
+The site should behave like a vertical story/slideshow experience.
+
+SLIDE 1 — INTRO
+Text:
+“2025 Friendship Wrapped”
+Subtitle:
+“For the person who accidentally became part of my everyday life.”
+Add animated glowing background gradients.
+Add a “Tap to Continue” prompt.
+
+SLIDE 2 — TOP PLAYLIST ENERGY
+Display:
+“The soundtrack of us”
+Embed a Spotify playlist iframe placeholder.
+Add floating music particles and spinning vinyl/CD aesthetic.
+
+SLIDE 3 — MOST REPLAYED MEMORY
+Create a card showing:
+“Most Replayed Memory”
+Example:
+“That late-night drive with the windows down.”
+Add cinematic styling and subtle moving background lights.
+
+SLIDE 4 — TOP GENRES
+Fake friendship genres styled like Spotify:
+
+“night drive core”
+“sending reels at 2am”
+“emotionally attached to playlists”
+“accidental therapy sessions”
+Display them in large animated colorful cards.
+
+SLIDE 5 — YEAR IN NUMBERS
+Animated fake stats:
+
+“312 songs shared”
+“47 hours of conversations”
+“1 friendship that survived distance”
+“countless inside jokes”
+Use animated counting numbers.
+
+SLIDE 6 — AURA
+Create an “Aura” section inspired by Spotify Wrapped.
+Use two glowing animated aura blobs merging together.
+Words:
+“nostalgic”
+“chaotic”
+“comforting”
+“cinematic”
+
+SLIDE 7 — HIDDEN NOTES
+Interactive section:
+Tapping floating album cards reveals hidden emotional notes/messages.
+Add smooth expanding animations.
+
+SLIDE 8 — FINAL MESSAGE
+Large emotional ending slide:
+“Thanks for being one of the best parts of my year.”
+Button:
+“Play the soundtrack”
+Link/button should smoothly scroll back to playlist section.
+
+EXTRA FEATURES:
+
+Add ambient animated background elements throughout the site.
+Add a floating progress indicator like story slides.
+Add optional background music toggle button.
+Add subtle phone vibration feedback if supported.
+Include placeholders for:
+Spotify playlist link
+custom photos
+hidden notes
+song titles
+Make transitions smooth and cinematic.
+Add loading animation on startup like Spotify Wrapped opening screens.
+
+IMPORTANT:
+
+Make the site look visually stunning and emotionally warm.
+Prioritize aesthetic polish and animations.
+The result should feel believable as a real Spotify Wrapped experience.
+Ensure everything is easy to customize later with personal text and images.

@@ -1,0 +1,6 @@
+{
+  "buildCommand": "pnpm --filter @workspace/friendship-wrapped run build",
+  "outputDirectory": "artifacts/friendship-wrapped/dist/public",
+  "installCommand": "pnpm install",
+  "framework": null
+}
